@@ -79,7 +79,7 @@ Now go into workplace units and change it to inches because I'm from the United 
 
 
 # The Box Construction
-Now that I have my document set up, I can build a box! Now let's imagine that I'm trying to give this brick I have in my room to someone and need to make a box for it. I've measured the brick so far, and it looks like it should fit in a 4 x 8 x 2.5 inch box.
+Now that I have my document set up, I can build a box! Now let's imagine that I'm trying to give [this brick I have in my personal website](http://katce.me/BRICKONLAPTOP) to someone and need to make a box for it. I've measured the brick so far, and it looks like it should fit in a 4 x 8 x 2.5 inch box.
 
 > Once I have my document open, I like to use the cube in the top right corner of my screen to change my perspective on the model. You can either click on the arrows around the box or on the box directly to shift the perspective of the build. I've clicked the "top" of the box for most my sketching here, but you may see other perspectives throughout the tutorial as I move the view cube!
 >
@@ -187,9 +187,9 @@ Now there are still gray patches all over the trapezoids. That's because the lid
 
 🩷 Extrude the trapezoids to the same length (7.5 inches)
 
-💚 Select the merge scope as the lid
+💚 Select the merge scope as the lid, so that the extrude removal becomes a part of the lid
 
-KATE MECH IMAGE 6
+![](https://cdn.hackclub.com/01a2a097-e6ac-792c-923f-ded086b97076/Screenshot%202026-12-22%20at%208.43.18%E2%80%AFPM.png)
 
 > You've been staring at your screen for a litte while now. Take a quick break to rest your eyes and grab some water! Btw if you send the word "cookie" in a message (not a thread) in [#advent](https://hackclub.enterprise.slack.com/archives/C0CPEUY6RQV), I'll send you a unique cookie recipe for reading my guide 🍪!!
 >
@@ -208,35 +208,53 @@ I could go back to the sketch phase and redimension all of my lengths... this wo
 
 ## 2. Scaling
 
-*OR* i could go into the tool search bar in OnShape and click search for "transform" and simply put how much larger or smaller you want the box, with 1 being the original height in ratio. I can put in 0.5 for a box half the size! 
+*OR* i could go into the tool search bar in OnShape and click search for "transform" and simply put how much larger or smaller you want the box, with 1 being the original height in ratio. I can put in 0.5 for a box half the size! This is the easier way to go about shrinking a build and can make things SO much less scary like when you use the wrong units!
 
-KATE RESIZING PHOTO
+|  |  |
+| :---: | :---: |
+| ![](https://cdn.hackclub.com/01a2a0c2-01d8-73e1-a4a4-5adf547d84f7/DAY9RESIZINGPHOTO1.png) |![](https://cdn.hackclub.com/01a2a0c2-0299-71ee-8cb3-3df79d24565e/DAY9RESIZINGPHOTO2.png) |
 
 # Text Engravement
 You have a functioning box!!... it just isn't very custom yet.
 
-Select
-# Ascii Art
-You may have seen [Ascii Art](https://en.wikipedia.org/wiki/ASCII_art$0) around, especially in websites and texts, but today we're going to apply it to CAD as well!
+Let's fix that by engraving some custom text on the box! In this case, I want to write "To: Santa From: Kate" so let's start a sketch on the lid of the box and select the text feature on Onshape!
+|  |  |
+| :---: | :---: |
+| ![](https://cdn.hackclub.com/01a2a111-86ba-7e68-9e75-e540095c4738/DAY9TEXT1.png) |![](https://cdn.hackclub.com/01a2a111-87d1-7145-bbc4-33411178749e/DAY9TEXT2.png) |
 
-Using the text engravement tool and either pre-made Ascii Art or an Image to Ascii Art program, 
+Once you're happy with your text, you can confirm the sketch and select the extrude feature with "Solid | Remove" to engrave the surface or "Solid | Add" to emboss it!
+
+# ASCII Art
+You may have seen [ASCII Art](https://en.wikipedia.org/wiki/ASCII_art) around, especially in websites and texts, but today we're going to apply it to CAD as well!
+
+Using the text engravement tool and either pre-made Ascii Art or an Image to Ascii Art program, you can get some really cool art! I personally love the [ASCII Art Archive](https://www.asciiart.eu/$0), which has a ton of cool assets!!!
+
+*As a general rule of thumb, please don't remove any artist's initials that they put on the work if you plan to use it 💖
+
+Here's what some of the really cool ASCII Art looks like on my box with the text engraving!!
+
+![](https://cdn.hackclub.com/01a2a111-4e8a-7026-a63a-7de1d5e619b0/DAY9ASCIIARTDONE.png)
 
 
+# Final Touches
 
+As a final touch, I changed to colors with Onshape's "Edit Appearance" feature to be more festive and presentable!!
+|  |  |
+| :---: | :---: |
+| ![](https://cdn.hackclub.com/01a2a114-f72b-79fc-ab49-f82c4b216009/DAY9FINAL.png) |![](https://cdn.hackclub.com/01a2a114-f7e4-7dfa-b953-24297778754a/DAY9FINALIMG2.png) |
 
 # Make it your own!!
-YOU HAVE 2 CUSTOM BOXES NOW YAYAYYYYY! 🎉🎉🎉
-Now it's time to make this box truly your own!!
+You have 1 custom and 1 regular sliding box now YAYAYYYYY! 🎉🎉🎉
+Now it's time to make these boxes truly your own!! 
 
-Here are some ideas to make the box unique + some cool resources if you're stuck on what to do!
+Here are some ideas to make the boxes unique + some cool resources if you're stuck on what to do!👀
 * Make some more ascii art or use shapes in onshape to make even more custom engravings
 * Check out how to [use the decal tool in onshape](https://www.youtube.com/watch?v=NqTjfXXfbpU$0) to get very precise designs in Onshape (does not show in print or exported file)!
 * Change up the shape for one or both of your boxes 
    * Make one of your boxes a unique shape using other shape tools in the first sketch or spline!
 * Make a [different closing mechanism or latch](https://www.youtube.com/watch?v=XqwiB_6rqpA$0) for the box to close with!
 
-
-
+Have fun and thank you so much for reading my guide!!!
 
 # Exporting
 *Written by  [@javi](https://hackclub.enterprise.slack.com/team/U0BBF2VMG5R)!!!*
@@ -257,8 +275,10 @@ Head to [printables.com](https://www.printables.com/) and click **Log in** at th
 ## Uploading Your Model
  
 First, click the **Create** button in the top right corner of the page and select "Model".
-![](https://cdn.hackclub.com/01a277d2-3774-7724-8b82-c14ec6c8e101/Advent%20(35).png)
-<img src="https://cdn.hackclub.com/01a277d2-3539-7c4a-9680-385c60444924/Advent%20(36).png" width="200" style="margin: 0 auto">
+
+|  |  |
+| :---: | :---: |
+| ![](https://cdn.hackclub.com/01a277d2-3774-7724-8b82-c14ec6c8e101/Advent%20(35).png)|![](https://cdn.hackclub.com/01a277d2-3539-7c4a-9680-385c60444924/Advent%20(36).png)|
 
 Upload your STEP files and fill in all the required information, including adding a description, uploading a photo, selecting **"Other Arts & Designs"** as the Main Category, and selecting a **"Creative Commons - Public Domain"** license.
 
@@ -267,22 +287,3 @@ Once you're done, click on the toggle to switch from saving a draft to actually 
 <img src="https://cdn.hackclub.com/01a277d2-347b-7f93-8f3c-c83cfb0e58b0/Advent%20(38).png" width="400" style="margin: 0 auto">
 
 Aaaaaand done! Your 3D models are published for the world to see :D
-
-
-
-
-
-
-
-
-
-
-
-# 💖Credits: 
-Inspiration and like the entire submission portion of the guide taken from [@javi](https://hackclub.enterprise.slack.com/team/U0BBF2VMG5R)'s awesome guide for Day 1's Snowflake Ornament Mission! (If you haven't already, I would really reccommend that mission it's so awesome omg!!)
-
-I also used this [youtube tutorial](https://www.youtube.com/watch?v=m8zA0L8lXG8$0) to help refine my design for the functioning part of the box! This guy has some awesome CAD tutorials, so be sure to check them out!
-
-Thank you to all my awesome artist friends who I saw doing Ascii Art and who inspired that portion of the customization!! Definitely one of my favorite parts of this guide!
-
-And a big, big thank you to advent team that made this whole program possible!! 
