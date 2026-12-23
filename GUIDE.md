@@ -29,7 +29,6 @@ Ususally when you run into an error in OnShape, there's going to be red text. Th
 | :---: | :---: |
 | ![](https://cdn.hackclub.com/01a2a097-e0bb-7d51-b046-70933c46f2a7/DAY9ERRORS1.png) |![](https://cdn.hackclub.com/01a2a097-e1bb-7c20-865f-05ed9cb93d16/DAY9ERRORS2.png) |
 
-(PUT IN THE VIDEO KATE YOU HAVE IT SAVED ON CANVA)
 
 ### 1. Check if it's a fluke 
 Now, I'm going to be honest, sometimes these errors show up when they theoretically shouldn't or it's just because of a typo, so before doing anything else, just undo your last step before the error and try re-doing those steps to see if it was a fluke first!
