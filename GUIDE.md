@@ -10,9 +10,9 @@ Today you'll learn how to debug errors, make several parts and put them together
 (**Note:** You can use a different CAD Program like Fusion or FreeCAD instead, but this guide is made specifically for OnShape and the advent team has more experience with OnShape, so if you are new to CAD and may need help, I would *very strongly* recommend you using Onshape.)
 
 # Video Guide (Optional)
-Hi there real quick!! If you learn a bit better with videos than written guides or get stuck on a certain area and want to better see what I've done in Onshape, check out this video version of the guide I made here! 
+Hi there real quick!! If you get stuck on a certain area and want to better see what I've done in Onshape, check out this video version of the guide I made here! 
 
-**KATE UPLOAD THE DARN VIDEO BEFORE LAUNCH ISTG STOP EDITING IT IN CANVATYFUIGFY&GTFR%TIUDFTYG**
+<video src="https://youtu.be/FO8rUdpRNDg" width="500" controls></video>
 
 Parts of the video are separated in the same way as the guide to make skipping easier if you're coming to it from the written guide!
 
@@ -37,7 +37,7 @@ Now, I'm going to be honest, sometimes these errors show up when they theoretica
 ### 2. Error Decoding
 If the error still persists, take a closer look at the explanation you're given when you get that red text. It can let you know exactly what's going on, and if you're not sure what it meant, you can just copy the error text and look up what it means in a search engine or help forum!
 
-### 3. Numberssss
+### 3. Numbers
 Sometimes changing your numbers to be a little higher or lower can fix an error, like in this example where making the thickness in one part lower can fix it! So long as it doesn't impact the actual functionality of your build and you aren't trying to make something super precise, it's usually alright to tweak numbers that you used in your last step a bit so they'll work!
 
 ### 4. The video
@@ -172,7 +172,7 @@ Now repeat that process but on the other side of that face so that you end up wi
 
 Confirm the sketch!
 ## Extruding Mechanism
-❤️ Now select extrude and set it to "Solid | New." Select the two red trapezoids from our sketch.
+❤️ Now select extrude and set it to "Solid | Add." Select the two red trapezoids from our sketch.
 
 🩷 Extrude the trapezoids to the length of the box minus 0.5 inches (7.5 inches here)!
 
@@ -261,7 +261,7 @@ Repeat this with the smaller box so that they're side-by-side like this!
 
 # Make it your own!!
 You have 1 custom and 1 regular sliding box now YAYAYYYYY! 🎉🎉🎉
-Now it's time to make these boxes truly your own!! 
+Now it's time to make these boxes truly your own!!
 
 Here are some ideas to make the boxes unique + some cool resources if you're stuck on what to do!👀
 * Make some more ascii art or use shapes in onshape to make even more custom engravings
@@ -269,6 +269,8 @@ Here are some ideas to make the boxes unique + some cool resources if you're stu
 * Change up the shape for one or both of your boxes 
    * Make one of your boxes a unique shape using other shape tools in the first sketch or spline!
 * Make a [different closing mechanism or latch](https://www.youtube.com/watch?v=XqwiB_6rqpA$0) for the box to close with!
+
+Once you've added your own twists to the boxes, you'll be able to submit!!
 
 Have fun and thank you so much for reading my guide!!!
 
