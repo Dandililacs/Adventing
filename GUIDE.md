@@ -1,7 +1,7 @@
 # Custom Present Box!!
 You've spent the past few days making a ton of cool projects, celebrating the holiday spirit with the community, and (probably) worrying a bit about what the perfect gift to get your loved ones would be, but... *what if the present box itself could be a special part of your gift?*
 
-**(PHOTO OF FINAL CUSTOM BOX ADD THIS KATE ISTG)**
+![](https://cdn.hackclub.com/01a2a114-f7e4-7dfa-b953-24297778754a/DAY9FINALIMG2.png)
 
 That's right! We're making 2 custom-engraved gift boxes that you can put presents inside and give to your amazing loved ones!!
 
@@ -196,7 +196,7 @@ Now there are still gray patches all over the trapezoids. That's because the lid
 ANYWAYS NOW YOU HAVE A WORKING SLIDING BOX!!!
 
 # Different Sizes
-Oops! Did I forget too tell you?😱 I also somehow have a mini brick I need to package for a gift! This is about a 6th of a brick so I really need a smaller box. 
+Oops! Did I forget?😱 I also somehow have a mini brick I need to package for a gift! This is about a 6th of a brick so I really need a smaller box. 
 
 First I want to duplicate the part studio so I can keep my old box!
 
@@ -243,6 +243,22 @@ As a final touch, I changed to colors with Onshape's "Edit Appearance" feature t
 | :---: | :---: |
 | ![](https://cdn.hackclub.com/01a2a114-f72b-79fc-ab49-f82c4b216009/DAY9FINAL.png) |![](https://cdn.hackclub.com/01a2a114-f7e4-7dfa-b953-24297778754a/DAY9FINALIMG2.png) |
 
+# Assembly 
+Assembly is a place in onshape where you can put together (aka assemble) different parts you made together!!
+
+On your project, there are a handful of tabs at the bottom. Select the one named "Assembly 1" and select the "Insert" feature!
+|  |  |
+| :---: | :---: |
+| ![](https://cdn.hackclub.com/01a2a12b-0bbf-7546-b156-02d42ad66542/DAY9ASSEMBLE2.png) |![](https://cdn.hackclub.com/01a2a12b-0d67-73ea-99ba-5af431342708/DAY9ASSEMBLEA2.png) |
+You'll see this pop-up! Click on the first box and move your mouse out to the center. You'll see a box following it, and if you click your mouse, it will place the box in the workspace!
+
+Repeat this with the smaller box so that they're side-by-side like this!
+![](https://cdn.hackclub.com/01a2a12b-0c86-7435-ae62-51780b975461/DAY9ASSEMBLE3.png)
+
+>If you make changes to the boxes after this (ex. changing the scale, that change will also be reflected in the Assembly!)
+>
+
+
 # Make it your own!!
 You have 1 custom and 1 regular sliding box now YAYAYYYYY! 🎉🎉🎉
 Now it's time to make these boxes truly your own!! 
@@ -287,3 +303,40 @@ Once you're done, click on the toggle to switch from saving a draft to actually 
 <img src="https://cdn.hackclub.com/01a277d2-347b-7f93-8f3c-c83cfb0e58b0/Advent%20(38).png" width="400" style="margin: 0 auto">
 
 Aaaaaand done! Your 3D models are published for the world to see :D
+
+
+
+
+
+
+
+
+
+
+
+# 💖Credits: 
+Inspiration and like the entire submission portion of the guide taken from [@javi](https://hackclub.enterprise.slack.com/team/U0BBF2VMG5R)'s awesome guide for Day 1's Snowflake Ornament Mission! (If you haven't already, I would really reccommend that mission it's so awesome omg!!)
+
+I also used this [youtube tutorial](https://www.youtube.com/watch?v=m8zA0L8lXG8$0) to help refine my design for the functioning part of the box! This guy has some awesome CAD tutorials, so be sure to check them out!
+
+Thank you to all my awesome artist friends who I saw doing Ascii Art and who inspired that portion of the customization!! Definitely one of my favorite parts of this guide!
+
+And a big, big thank you to advent team that made this whole program possible!! 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
