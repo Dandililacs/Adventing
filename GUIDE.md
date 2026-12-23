@@ -238,9 +238,35 @@ Here are some ideas to make the box unique + some cool resources if you're stuck
 
 
 
-# Submission
-(Steal this from Javi bc it's the same uhhh)
+# Exporting
+*Written by  [@javi](https://hackclub.enterprise.slack.com/team/U0BBF2VMG5R)!!!*
 
+We're nearly there! To submit at the end, you'll have to submit your "source files". The STEP file(s) we exported earlier only tells others the 3D geometry of the model, but not how it was made! **For Onshape, this is just going to be the link to your document (copy the URL)** which is already public by default so you're good to go.
+
+If you used another editor, please export your source files and attach them in the submission form. For Fusion, for example, this would be a .f3d file!
+
+# Uploading to Printables
+*Written by  [@javi](https://hackclub.enterprise.slack.com/team/U0BBF2VMG5R)!!!*
+
+Ok I promise we're ALMOST done! Now that you have your STEP files, we need to put them somewhere for the world to see. That's where [Printables](https://www.printables.com/) comes in! It's a website where people share 3D printable designs, and it's where you'll upload your ornaments! **This is also super important because you'll have to submit your Printables link to ship!**
+
+## Making an Account
+
+Head to [printables.com](https://www.printables.com/) and click **Log in** at the top to sign up for a free account (or log in if you already have one).
+ 
+## Uploading Your Model
+ 
+First, click the **Create** button in the top right corner of the page and select "Model".
+![](https://cdn.hackclub.com/01a277d2-3774-7724-8b82-c14ec6c8e101/Advent%20(35).png)
+<img src="https://cdn.hackclub.com/01a277d2-3539-7c4a-9680-385c60444924/Advent%20(36).png" width="200" style="margin: 0 auto">
+
+Upload your STEP files and fill in all the required information, including adding a description, uploading a photo, selecting **"Other Arts & Designs"** as the Main Category, and selecting a **"Creative Commons - Public Domain"** license.
+
+Once you're done, click on the toggle to switch from saving a draft to actually publishing!
+
+<img src="https://cdn.hackclub.com/01a277d2-347b-7f93-8f3c-c83cfb0e58b0/Advent%20(38).png" width="400" style="margin: 0 auto">
+
+Aaaaaand done! Your 3D models are published for the world to see :D
 
 
 
