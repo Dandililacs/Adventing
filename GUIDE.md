@@ -76,6 +76,26 @@ Now go into workplace units and change it to inches because I'm from the United 
 | :---: | :---: |
 | ![](https://cdn.hackclub.com/01a2a097-e007-7fd7-a278-2bc748281dd4/DAY9DOCUMENT3.png)|![](https://cdn.hackclub.com/01a2a0a3-e6ca-7156-bfd2-0ab6f8ea3464/ForgotThis.png) |
 
+# Time Tracking
+*Taken from  [@javi](https://hackclub.enterprise.slack.com/team/U0BBF2VMG5R)'s Day 1 guide!!!*
+
+Before we continue, we need to set up our time tracking! You can't submit a project without it, so we'll be using [Lapse](https://lapse.hackclub.com/) to track time spent making your boxes. If you haven't used Lapse before, it only takes a couple clicks to set up so don't worry!
+ 
+First, head to [lapse.hackclub.com](https://lapse.hackclub.com/) and sign in with Hack Club. Then, follow the steps in the annotated screenshots below:
+ 
+![](https://cdn.hackclub.com/01a2779f-5f66-7bc9-a471-7d565e8eb5be/Advent%20(30).png)
+![](https://cdn.hackclub.com/01a2779f-5e47-7f48-ac19-76d6f7239110/Advent%20(31).png)
+![](https://cdn.hackclub.com/01a2779f-6055-7e73-b28c-f97ccf7c3c99/Advent%20(32).png)
+<img src="https://cdn.hackclub.com/01a2779f-5d7d-7eef-bfc1-58f027012ebb/Advent%20(33).png" width="300" style="margin: 0 auto">
+ 
+And ta-da, you're all set up! Make sure to keep your Lapse tab open so it continues to record a timelapse of your screen as you work on your project. You can also pause or stop the recording at any time. 
+ 
+When you're done with your project and stop the recording, you can "cut" parts during which you weren't working or "mask" parts where sensitive information might've been visible (if a notification from a friend popped up, for example). Once that's done, fill the details of your timelapse and sync it to Hackatime by selecting to make a new Hackatime project for the timelapse, like in the screenshot below!
+ 
+<img src="https://cdn.hackclub.com/01a277b1-5ec3-793d-abd5-589032b7cbde/Advent%20(34).png" width="300" style="margin: 0 auto">
+ 
+ 
+Now that we have our time tracking sorted, we should be good to actually start working on the boxes!!
 
 # The Box Construction
 Now that I have my document set up, I can build a box! Now let's imagine that I'm trying to give [this brick I have in my personal website](http://katce.me/BRICKONLAPTOP) to someone and need to make a box for it. I've measured the brick so far, and it looks like it should fit in a 4 x 8 x 2.5 inch box.
